@@ -1,0 +1,131 @@
+{
+  "dir": "ltr",
+  "lang": "en",
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "noResults": "No results found",
+    "currency": "SAR",
+    "home": "Home",
+    "back": "Back"
+  },
+  "nav": {
+    "home": "Home",
+    "skincare": "Skincare",
+    "haircare": "Haircare",
+    "makeup": "Makeup",
+    "accessories": "Accessories",
+    "sugarFriends": "Sugar Friends",
+    "searchPlaceholder": "Search products...",
+    "cart": "Cart",
+    "wishlist": "Wishlist",
+    "myAccount": "My Account",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "announcement": {
+    "text": "Free shipping on orders over 200 SAR | 15% off your first order with code: SUGAR15"
+  },
+  "hero": {
+    "title": "Your Beauty Starts Here",
+    "subtitle": "Discover the best cosmetics and skincare at unbeatable prices",
+    "cta": "Shop Now"
+  },
+  "home": {
+    "bestSellers": "Best Sellers",
+    "bestSellersSubtitle": "Our customers' favorite products",
+    "shopAll": "Shop All",
+    "categories": "Shop by Category",
+    "whyUs": "Why Sugar Beauty?",
+    "freeShipping": "Free Shipping",
+    "freeShippingDesc": "On orders over 200 SAR",
+    "originalProducts": "Original Products",
+    "originalProductsDesc": "100% authentic & guaranteed",
+    "fastDelivery": "Fast Delivery",
+    "fastDeliveryDesc": "2-5 business days",
+    "easyReturn": "Easy Returns",
+    "easyReturnDesc": "Within 14 days"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "createAccount": "Create Account",
+    "loginTitle": "Welcome Back",
+    "loginSubtitle": "Sign in to enjoy a premium shopping experience",
+    "registerTitle": "Join Sugar Beauty",
+    "registerSubtitle": "Create your account and get 15% off your first order",
+    "forgotTitle": "Forgot Password",
+    "forgotSubtitle": "Enter your email and we'll send you a verification code",
+    "sendCode": "Send Code",
+    "verifyCode": "Verify Code",
+    "enterCode": "Enter verification code",
+    "codeSent": "Verification code sent to your email",
+    "newPassword": "New Password",
+    "resetPassword": "Reset Password",
+    "resetSuccess": "Password changed successfully",
+    "passwordMismatch": "Passwords don't match",
+    "profile": "Profile",
+    "welcome": "Welcome"
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "outOfStock": "Out of Stock",
+    "badge": {
+      "new": "New",
+      "bestseller": "Best Seller",
+      "limited": "Limited Edition",
+      "natural": "Natural Ingredients",
+      "professional": "Professional",
+      "skincare": "Skincare",
+      "offer": "Special Offer"
+    }
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "total": "Total",
+    "checkout": "Checkout",
+    "continueShopping": "Continue Shopping",
+    "remove": "Remove",
+    "quantity": "Quantity"
+  },
+  "footer": {
+    "about": "About Sugar Beauty",
+    "aboutText": "A specialized store for cosmetics and skincare products. We offer the best original products at competitive prices.",
+    "quickLinks": "Quick Links",
+    "customerService": "Customer Service",
+    "contactUs": "Contact Us",
+    "privacyPolicy": "Privacy Policy",
+    "returnPolicy": "Return Policy",
+    "faq": "FAQ",
+    "rights": "All rights reserved"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "orders": "Orders",
+    "reports": "Reports",
+    "settings": "Settings",
+    "totalRevenue": "Total Revenue",
+    "totalOrders": "Total Orders",
+    "totalProducts": "Total Products",
+    "customers": "Customers",
+    "recentOrders": "Recent Orders",
+    "topProducts": "Top Selling Products"
+  }
+}

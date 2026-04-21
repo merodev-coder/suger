@@ -1,0 +1,6 @@
+﻿src/lib/animationUtils.ts(32,23): error TS1005: '>' expected.
+src/lib/animationUtils.ts(32,39): error TS1109: Expression expected.
+src/lib/animationUtils.ts(32,40): error TS1109: Expression expected.
+src/lib/animationUtils.ts(34,21): error TS1005: '>' expected.
+src/lib/animationUtils.ts(34,33): error TS1109: Expression expected.
+src/lib/animationUtils.ts(34,34): error TS1109: Expression expected.

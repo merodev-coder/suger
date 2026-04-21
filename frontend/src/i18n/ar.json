@@ -1,0 +1,131 @@
+{
+  "dir": "rtl",
+  "lang": "ar",
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "retry": "إعادة المحاولة",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "search": "بحث",
+    "noResults": "لا توجد نتائج",
+    "currency": "ر.س",
+    "home": "الرئيسية",
+    "back": "رجوع"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "skincare": "العناية بالبشرة",
+    "haircare": "العناية بالشعر",
+    "makeup": "المكياج",
+    "accessories": "الإكسسوارات",
+    "sugarFriends": "شوقر فريندز",
+    "searchPlaceholder": "ابحثي عن منتجات...",
+    "cart": "سلة التسوق",
+    "wishlist": "المفضلة",
+    "myAccount": "حسابي",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة"
+  },
+  "announcement": {
+    "text": "شحن مجاني للطلبات فوق 200 ر.س | خصم 15% على أول طلب بكود: SUGAR15"
+  },
+  "hero": {
+    "title": "جمالك يبدأ من هنا",
+    "subtitle": "اكتشفي أفضل مستحضرات التجميل والعناية بأسعار لا تُقاوم",
+    "cta": "تسوّقي الآن"
+  },
+  "home": {
+    "bestSellers": "الأكثر مبيعاً",
+    "bestSellersSubtitle": "المنتجات المفضلة لدى عملائنا",
+    "shopAll": "تسوّقي الكل",
+    "categories": "تسوّقي حسب الفئة",
+    "whyUs": "لماذا شوقر بيوتي؟",
+    "freeShipping": "شحن مجاني",
+    "freeShippingDesc": "للطلبات فوق 200 ر.س",
+    "originalProducts": "منتجات أصلية",
+    "originalProductsDesc": "100% أصلية ومضمونة",
+    "fastDelivery": "توصيل سريع",
+    "fastDeliveryDesc": "من 2-5 أيام عمل",
+    "easyReturn": "إرجاع سهل",
+    "easyReturnDesc": "خلال 14 يوم"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "logout": "تسجيل الخروج",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "name": "الاسم الكامل",
+    "phone": "رقم الهاتف",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "createAccount": "إنشاء حساب جديد",
+    "loginTitle": "مرحباً بك مجدداً",
+    "loginSubtitle": "سجلي دخولك للاستمتاع بتجربة تسوق مميزة",
+    "registerTitle": "انضمي إلى شوقر بيوتي",
+    "registerSubtitle": "أنشئي حسابك واحصلي على خصم 15% على أول طلب",
+    "forgotTitle": "نسيت كلمة المرور",
+    "forgotSubtitle": "أدخلي بريدك الإلكتروني وسنرسل لك كود التحقق",
+    "sendCode": "إرسال الكود",
+    "verifyCode": "تحقق من الكود",
+    "enterCode": "أدخلي كود التحقق",
+    "codeSent": "تم إرسال كود التحقق إلى بريدك الإلكتروني",
+    "newPassword": "كلمة المرور الجديدة",
+    "resetPassword": "تغيير كلمة المرور",
+    "resetSuccess": "تم تغيير كلمة المرور بنجاح",
+    "passwordMismatch": "كلمات المرور غير متطابقة",
+    "profile": "الملف الشخصي",
+    "welcome": "مرحباً"
+  },
+  "product": {
+    "addToCart": "أضيفي للسلة",
+    "outOfStock": "نفذت الكمية",
+    "badge": {
+      "new": "جديد",
+      "bestseller": "الأكثر مبيعاً",
+      "limited": "إصدار محدود",
+      "natural": "مكونات طبيعية",
+      "professional": "احترافي",
+      "skincare": "عناية بالبشرة",
+      "offer": "عرض خاص"
+    }
+  },
+  "cart": {
+    "title": "سلة التسوق",
+    "empty": "سلة التسوق فارغة",
+    "total": "المجموع",
+    "checkout": "إتمام الطلب",
+    "continueShopping": "متابعة التسوق",
+    "remove": "إزالة",
+    "quantity": "الكمية"
+  },
+  "footer": {
+    "about": "عن شوقر بيوتي",
+    "aboutText": "متجر متخصص في مستحضرات التجميل والعناية بالبشرة والشعر. نوفر لك أفضل المنتجات الأصلية بأسعار منافسة.",
+    "quickLinks": "روابط سريعة",
+    "customerService": "خدمة العملاء",
+    "contactUs": "تواصلي معنا",
+    "privacyPolicy": "سياسة الخصوصية",
+    "returnPolicy": "سياسة الإرجاع",
+    "faq": "الأسئلة الشائعة",
+    "rights": "جميع الحقوق محفوظة"
+  },
+  "admin": {
+    "dashboard": "لوحة التحكم",
+    "products": "المنتجات",
+    "orders": "الطلبات",
+    "reports": "التقارير",
+    "settings": "الإعدادات",
+    "totalRevenue": "إجمالي الإيرادات",
+    "totalOrders": "إجمالي الطلبات",
+    "totalProducts": "إجمالي المنتجات",
+    "customers": "العملاء",
+    "recentOrders": "أحدث الطلبات",
+    "topProducts": "المنتجات الأكثر مبيعاً"
+  }
+}

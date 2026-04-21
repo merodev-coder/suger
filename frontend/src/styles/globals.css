@@ -1,0 +1,261 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-pink: #E91E8C;
+    --color-crimson: #880E4F;
+    --color-light-pink: #FCE4EC;
+    --color-card-border: #F8BBD0;
+    --color-page-bg: #FFF5F8;
+    --color-dark-text: #333333;
+    --color-muted: #777777;
+    --color-footer: #1A0A10;
+    --font-tajawal: 'Tajawal', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply bg-sugar-bg text-text-primary font-tajawal antialiased;
+    overflow-x: hidden;
+    text-align: right;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #FFF5F8;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #F8BBD0;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #E91E8C;
+  }
+}
+
+@layer components {
+  /* ─── Buttons ─── */
+  .btn-primary {
+    @apply bg-pink text-white font-bold py-3 px-8 rounded-pill transition-all duration-300 shadow-btn;
+  }
+  .btn-primary:hover {
+    @apply shadow-btn-hover scale-105;
+    background: #D81B7A;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-pink font-bold py-3 px-8 rounded-pill border border-pink transition-all duration-300;
+  }
+  .btn-secondary:hover {
+    @apply bg-pink-50 scale-105;
+  }
+
+  /* ─── Product Cards ─── */
+  .product-card {
+    @apply bg-white border border-sugar-border rounded-card transition-all duration-200 cursor-pointer overflow-hidden;
+  }
+  .product-card:hover {
+    transform: scale(1.03);
+    @apply shadow-card-hover;
+  }
+
+  /* ─── Badges ─── */
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-bold;
+  }
+  .badge-new {
+    @apply bg-pink text-white;
+  }
+  .badge-bestseller {
+    @apply bg-crimson text-white;
+  }
+  .badge-limited {
+    background: linear-gradient(135deg, #E91E8C, #880E4F);
+    @apply text-white;
+  }
+  .badge-natural {
+    @apply bg-green-500 text-white;
+  }
+  .badge-professional {
+    @apply bg-purple-600 text-white;
+  }
+  .badge-skincare {
+    @apply bg-pink-100 text-crimson;
+  }
+  .badge-offer {
+    @apply bg-red-500 text-white;
+  }
+
+  /* ─── Filter Tabs ─── */
+  .filter-tab {
+    @apply px-5 py-2 rounded-pill text-sm font-medium border border-sugar-border bg-white text-text-muted transition-all duration-200 cursor-pointer;
+  }
+  .filter-tab:hover {
+    @apply border-pink text-pink;
+  }
+  .filter-tab.active {
+    @apply bg-pink text-white border-pink;
+  }
+
+  /* ─── Section Container ─── */
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-12 lg:py-20;
+  }
+
+  /* ─── Price Display ─── */
+  .price {
+    @apply text-crimson font-bold;
+  }
+
+  /* ─── Input Fields ─── */
+  .input-field {
+    @apply bg-white border border-sugar-border text-text-primary placeholder-text-muted rounded-xl px-4 py-3 transition-all duration-200 focus:border-pink focus:ring-2 focus:ring-pink/20 focus:outline-none;
+  }
+
+  /* ─── Navigation ─── */
+  .nav-link {
+    @apply text-text-primary font-medium transition-all duration-200 relative hover:text-pink;
+  }
+  .nav-link.active {
+    @apply text-pink;
+  }
+
+  /* ─── Tables (Admin) ─── */
+  .table-sugar {
+    @apply w-full;
+  }
+  .table-sugar th {
+    @apply bg-pink-50 text-crimson font-bold text-right px-4 py-3 border-b border-sugar-border;
+  }
+  .table-sugar td {
+    @apply bg-white text-text-primary px-4 py-3 border-b border-sugar-border/50;
+  }
+  .table-sugar tr:hover td {
+    @apply bg-pink-50/50;
+  }
+
+  /* ─── Announcement Bar ─── */
+  .announcement-bar {
+    @apply bg-pink text-white text-center py-2 text-sm font-medium;
+  }
+
+  /* ─── Scrollbar utilities ─── */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* ─── Loading States ─── */
+  .shimmer {
+    background: linear-gradient(90deg, #FCE4EC 25%, #FFF5F8 50%, #FCE4EC 75%);
+    background-size: 200% 100%;
+    animation: shimmer 2s linear infinite;
+  }
+
+  .skeleton {
+    @apply shimmer rounded-card;
+  }
+
+  /* ─── Trust Badge ─── */
+  .trust-badge {
+    @apply flex flex-col items-center text-center p-6 rounded-card bg-white border border-sugar-border transition-all duration-200;
+  }
+  .trust-badge:hover {
+    @apply shadow-card border-pink-200;
+  }
+
+  /* ─── Marquee ─── */
+  .marquee-container {
+    @apply bg-crimson text-white overflow-hidden py-3;
+  }
+
+  /* ─── Admin Sidebar ─── */
+  .admin-sidebar {
+    @apply bg-crimson text-white min-h-screen;
+  }
+  .admin-sidebar .sidebar-link {
+    @apply flex items-center gap-3 px-4 py-3 text-white/80 font-medium transition-all duration-200 rounded-xl mx-2;
+  }
+  .admin-sidebar .sidebar-link:hover {
+    @apply bg-white/10 text-white;
+  }
+  .admin-sidebar .sidebar-link.active {
+    @apply bg-white text-crimson font-bold;
+  }
+
+  /* ─── Admin Cards ─── */
+  .admin-card {
+    @apply bg-white rounded-card border border-sugar-border overflow-hidden;
+  }
+}
+
+@layer utilities {
+  /* ─── Touch Targets ─── */
+  .touch-target {
+    @apply min-h-[44px] min-w-[44px];
+  }
+
+  /* ─── Mobile Container ─── */
+  .mobile-container {
+    @apply w-full px-4 sm:px-6 lg:px-8 xl:px-12;
+  }
+
+  /* ─── Text Utilities ─── */
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* ─── Fluid Typography ─── */
+  .text-fluid-sm {
+    font-size: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+  }
+  .text-fluid-base {
+    font-size: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
+  }
+  .text-fluid-lg {
+    font-size: clamp(1.125rem, 1rem + 0.6vw, 1.25rem);
+  }
+  .text-fluid-xl {
+    font-size: clamp(1.25rem, 1.1rem + 0.7vw, 1.5rem);
+  }
+  .text-fluid-2xl {
+    font-size: clamp(1.5rem, 1.2rem + 1.5vw, 2rem);
+  }
+  .text-fluid-3xl {
+    font-size: clamp(1.875rem, 1.5rem + 1.8vw, 2.5rem);
+  }
+  .text-fluid-4xl {
+    font-size: clamp(2rem, 1.5rem + 2.5vw, 3.5rem);
+  }
+
+  /* ─── Reduce Motion ─── */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
